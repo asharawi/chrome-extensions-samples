@@ -1,0 +1,105 @@
+:root {
+  color-scheme: light dark;
+  font-family: "Google Sans", system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+header h1 {
+  margin: 0 0 4px;
+  font-size: 20px;
+}
+
+header p {
+  margin: 0;
+  color: #5f6368;
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #dadce0;
+  background: #ffffff;
+}
+
+label {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+textarea {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid #dadce0;
+  padding: 10px;
+  font-size: 14px;
+  resize: vertical;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+button {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #dadce0;
+  background: #f8f9fa;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.status {
+  font-size: 13px;
+  color: #5f6368;
+}
+
+.status.error {
+  color: #d93025;
+}
+
+.response {
+  white-space: pre-wrap;
+  font-size: 14px;
+  margin: 0;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #202124;
+    color: #e8eaed;
+  }
+
+  header p {
+    color: #9aa0a6;
+  }
+
+  .panel {
+    background: #2d2e30;
+    border-color: #3c4043;
+  }
+
+  textarea,
+  button {
+    background: #202124;
+    color: #e8eaed;
+    border-color: #3c4043;
+  }
+}
