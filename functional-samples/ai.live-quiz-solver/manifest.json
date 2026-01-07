@@ -1,0 +1,17 @@
+{
+  "name": "Live Quiz Solver AI",
+  "version": "0.1",
+  "manifest_version": 3,
+  "description": "Use Chrome's on-device AI to help solve live quizzes.",
+  "minimum_chrome_version": "138",
+  "background": {
+    "service_worker": "service-worker.js"
+  },
+  "permissions": ["activeTab", "scripting", "sidePanel", "storage"],
+  "side_panel": {
+    "default_path": "sidepanel/index.html"
+  },
+  "action": {
+    "default_title": "Open Live Quiz Solver"
+  }
+}

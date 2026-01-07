@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Live Quiz Solver AI</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Live Quiz Solver AI</h1>
+      <p>
+        Paste a quiz question and answers, or capture a selection from the page.
+      </p>
+    </header>
+
+    <section class="panel">
+      <label for="quiz-input">Question and answers</label>
+      <textarea
+        id="quiz-input"
+        rows="8"
+        placeholder="Example:\nWhat is the capital of Japan?\nA. Kyoto\nB. Tokyo\nC. Osaka"
+      ></textarea>
+      <div class="actions">
+        <button id="button-capture" type="button">Use selection</button>
+        <button id="button-reset" type="button">Reset</button>
+        <button id="button-solve" type="button" disabled>Solve quiz</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Suggested answer</h2>
+      <div id="loading" class="status" hidden>Thinking...</div>
+      <div id="error" class="status error" hidden></div>
+      <pre id="response" class="response" hidden></pre>
+    </section>
+
+    <script src="index.js" type="module"></script>
+  </body>
+</html>
